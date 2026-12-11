@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.peerup.controller.SplashController" stylesheets="@peerup.css"
+      styleClass="page splash-page" spacing="14" alignment="CENTER">
+    <Label fx:id="screenKey" text="splash" visible="false" managed="false"/>
+    <Region VBox.vgrow="ALWAYS"/>
+    <ImageView fitWidth="350" fitHeight="330" preserveRatio="true" styleClass="splash-logo">
+        <image><Image url="@peerup-logo.png"/></image>
+    </ImageView>
+    <Label text="Peer Tutoring for UNO-R IT Students" styleClass="muted"/>
+    <Region VBox.vgrow="ALWAYS"/>
+    <Button text="Get Started" onAction="#continueLogin" maxWidth="Infinity"/>
+</VBox>

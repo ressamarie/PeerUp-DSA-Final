@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?><?import javafx.scene.image.ImageView?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.TutorProfileController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="tutor-profile" visible="false" managed="false"/><VBox styleClass="page profile-page" spacing="12"><Label text="‹ Tutor Profile" styleClass="title"/><ImageView fx:id="tutorAvatar" fitWidth="104" fitHeight="104"/><Label fx:id="profileLabel" text="Tutor details" styleClass="profile-info" wrapText="true"/><Separator/><Label text="Subjects and availability are listed above." styleClass="section-title"/><Button text="Request Tutoring" onAction="#request" maxWidth="Infinity"/></VBox></VBox>
+
+
+

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.SessionsController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="sessions" visible="false" managed="false"/><VBox styleClass="page" spacing="12"><Label text="My Sessions" styleClass="title"/><ListView fx:id="rows" onMouseClicked="#openSessionDetails" prefHeight="560"/><HBox spacing="8"><Button text="Open Details" onAction="#openSessionDetails"/><Button text="Mark Completed" onAction="#markComplete"/><Button text="Cancel" onAction="#cancelSession"/></HBox></VBox></VBox>
+
+
+
+
+

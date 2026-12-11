@@ -1,0 +1,43 @@
+.root { -fx-font-family: "Segoe UI", Arial, sans-serif; -fx-font-size: 13px; -fx-background-color: #F2F6FC; }
+.app-root { -fx-background-color: #F2F6FC; }
+.topbar { -fx-background-color: white; -fx-padding: 14 18; -fx-alignment: center-left; -fx-spacing: 8; -fx-border-color: transparent transparent #E6ECF4 transparent; }
+.brand { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #2055AC; }
+.brand-icon { -fx-font-size: 20px; -fx-text-fill: #356CC8; }
+.screen-host { -fx-background-color: #F2F6FC; }
+.page { -fx-padding: 18; -fx-background-color: #F2F6FC; }
+.auth-card { -fx-padding: 30 20; -fx-background-color: white; -fx-background-radius: 18; -fx-border-color: #E5EBF3; -fx-border-radius: 18; }
+.logo { -fx-font-size: 34px; -fx-font-weight: bold; -fx-text-fill: #2055AC; }
+.title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1B2E4B; }
+.section-title { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #273A57; }
+.muted { -fx-text-fill: #758399; -fx-font-size: 11px; }
+.button { -fx-background-color: #326BC8; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 9; -fx-padding: 10 14; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #285BB1; }
+.text-field,.password-field,.text-area,.combo-box,.date-picker { -fx-background-color: white; -fx-background-radius: 9; -fx-border-color: #DCE4EF; -fx-border-radius: 9; -fx-padding: 8; }
+.list-view { -fx-background-color: white; -fx-background-radius: 13; -fx-border-color: #E2E9F2; -fx-border-radius: 13; -fx-padding: 5; }
+.list-cell { -fx-padding: 12; -fx-background-color: white; -fx-border-color: transparent transparent #EDF1F6 transparent; }
+.bottom-nav { -fx-background-color: white; -fx-padding: 6; -fx-spacing: 3; -fx-border-color: #E3E9F1 transparent transparent transparent; }
+.bottom-nav .button { -fx-background-color: transparent; -fx-text-fill: #637187; -fx-font-size: 10px; -fx-padding: 6 4; -fx-max-width: Infinity; }
+.quick-grid { -fx-spacing: 8; -fx-alignment: center; }
+.profile-page { -fx-alignment: center; }
+.avatar-large { -fx-font-size: 48px; -fx-background-color: #E4ECF7; -fx-background-radius: 48; -fx-padding: 12; }
+.profile-info { -fx-font-size: 15px; -fx-text-alignment: center; -fx-text-fill: #273A57; }
+.chat-list { -fx-background-color: transparent; -fx-background-insets: 0; -fx-border-color: transparent; -fx-padding: 2; }
+.chat-list .list-cell { -fx-background-color: transparent; -fx-border-color: transparent; -fx-padding: 5 8; }
+.chat-list .list-cell:filled:selected, .chat-list .list-cell:filled:selected:focused { -fx-background-color: transparent; }
+.chat-bubble { -fx-padding: 9 13; -fx-background-radius: 17; -fx-font-size: 13px; }
+.chat-bubble-outgoing { -fx-background-color: #326BC8; -fx-text-fill: white; -fx-background-radius: 17 17 4 17; }
+.chat-bubble-incoming { -fx-background-color: #E3E7ED; -fx-text-fill: #26364D; -fx-background-radius: 17 17 17 4; }
+.chat-time, .chat-day { -fx-font-size: 10px; -fx-text-fill: #78869A; -fx-padding: 0 5 0 5; }
+.chat-day { -fx-font-size: 10px; -fx-font-weight: bold; -fx-padding: 3 0 1 0; }
+.tutor-results { -fx-background-color: white; -fx-background-radius: 16; -fx-border-color: #DEE6F0; -fx-border-radius: 16; -fx-padding: 4; }
+.tutor-results .list-cell { -fx-padding: 18 15; -fx-background-color: white; -fx-border-color: transparent transparent #E7ECF3 transparent; }
+.tutor-results .list-cell:filled:selected, .tutor-results .list-cell:filled:selected:focused { -fx-background-color: #F1F6FF; -fx-background-radius: 9; }
+.tutor-avatar { -fx-min-width: 52px; -fx-min-height: 52px; -fx-pref-width: 52px; -fx-pref-height: 52px; -fx-alignment: center; -fx-background-color: #E7EDF6; -fx-background-radius: 30px; -fx-text-fill: #52729D; -fx-font-size: 20px; -fx-font-weight: bold; }
+.tutor-name { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #1D2F4B; }
+.tutor-metadata { -fx-font-size: 12px; -fx-text-fill: #718198; }
+.tutor-rating { -fx-font-size: 12px; -fx-text-fill: #D98212; }
+.tutor-arrow { -fx-font-size: 22px; -fx-text-fill: #8090A5; }
+.search-button { -fx-min-width: 82px; }
+.primary-action { -fx-padding: 12 18; }
+.secondary-action { -fx-background-color: #E8EEF7; -fx-text-fill: #28599D; }
+.review-list .list-cell { -fx-padding: 12; -fx-wrap-text: true; }

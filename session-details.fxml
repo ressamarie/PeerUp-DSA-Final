@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?><?import javafx.scene.image.ImageView?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.SessionDetailsController" stylesheets="@peerup.css" styleClass="page" spacing="12"><Label fx:id="screenKey" text="session-details" visible="false" managed="false"/><Label text="‹ Session Details" styleClass="title"/><ImageView fx:id="otherAvatar" fitWidth="54" fitHeight="54"/><Label fx:id="detailSubject" text="Session" styleClass="section-title"/><Label fx:id="detailStatus" text="Session partner and status"/><Label fx:id="detailWhen" text="Date and time" wrapText="true"/><TextArea promptText="Session notes" prefRowCount="5"/><Button text="Reschedule" onAction="#reschedule"/><Button text="Mark Complete" onAction="#markComplete"/><Button text="Cancel Session" onAction="#cancelSession"/></VBox>
+
+
+

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.RequestsController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="requests" visible="false" managed="false"/><VBox styleClass="page" spacing="12"><Label text="Tutoring Requests" styleClass="title"/><ListView fx:id="rows" prefHeight="520"/><HBox spacing="10"><Button text="Decline" onAction="#decline"/><Button text="Accept Request" onAction="#accept"/></HBox></VBox></VBox>
+
+
+

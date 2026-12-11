@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.peerup.controller.TutorsController" stylesheets="@peerup.css" spacing="12">
+    <Label fx:id="screenKey" text="tutors" visible="false" managed="false"/>
+    <VBox styleClass="page" spacing="14">
+        <Label text="Find a peer tutor" styleClass="title"/>
+        <Label text="Search by subject, tutor name, or availability. Results are sorted by your choice."
+               styleClass="muted" wrapText="true"/>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <TextField fx:id="query" promptText="Subject, tutor name, or availability"
+                       onAction="#find" HBox.hgrow="ALWAYS"/>
+            <Button text="Search" onAction="#find" styleClass="search-button"/>
+        </HBox>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <ComboBox fx:id="filterChoice" promptText="Filter tutors" onAction="#applySearch"
+                      HBox.hgrow="ALWAYS"/>
+            <ComboBox fx:id="sortChoice" promptText="Sort by" onAction="#applySearch"
+                      HBox.hgrow="ALWAYS"/>
+        </HBox>
+        <ListView fx:id="tutorList" onMouseClicked="#openTutorOnDoubleClick"
+                  prefHeight="480" VBox.vgrow="ALWAYS" styleClass="tutor-results"/>
+        <Button text="Request selected tutor" onAction="#requestSelected"
+                styleClass="primary-action"/>
+    </VBox>
+</VBox>
+

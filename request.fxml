@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.RequestController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="request" visible="false" managed="false"/><VBox styleClass="page" spacing="12"><Label text="‹ Request Tutoring" styleClass="title"/><Label text="Selected tutor" styleClass="section-title"/><ComboBox fx:id="subjectBox" promptText="Select subject"/><Label text="Preferred Schedule" styleClass="section-title"/><DatePicker fx:id="date" promptText="Select date"/><TextField fx:id="time" promptText="◷  Select time"/><Label text="Message (Optional)" styleClass="section-title"/><TextArea fx:id="note" promptText="Add a message..." prefRowCount="4"/><Button text="Send Request" onAction="#sendRequest" maxWidth="Infinity"/></VBox></VBox>
+
+
+
+

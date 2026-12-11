@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?><?import javafx.scene.image.ImageView?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.ProfileController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="profile" visible="false" managed="false"/><VBox styleClass="page" spacing="12"><ImageView fx:id="profileAvatar" fitWidth="72" fitHeight="72"/><Label text="My Profile" styleClass="title"/><TextField fx:id="name" promptText="Tutor name (linked to account)"/><TextField fx:id="tutorYear" promptText="Year level"/><TextField fx:id="tutorProgram" promptText="Program (e.g. BSIT)"/><TextField fx:id="subjects" promptText="Subjects"/><TextField fx:id="availability" promptText="Availability"/><Button text="Save Profile" onAction="#saveProfile"/></VBox></VBox>
+
+
+
+
+

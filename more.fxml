@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.MoreController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="more" visible="false" managed="false"/><VBox styleClass="page" spacing="12"><Label text="More" styleClass="title"/><Button text="Notifications" onAction="#goNotifications"/><Button text="Session Details" onAction="#goSessionDetails"/><Button text="Requests" onAction="#goRequests"/><Button text="My Profile" onAction="#goProfile"/><Button text="Ratings &amp; Reviews" onAction="#goRatings"/><Button text="Log Out" onAction="#logout"/></VBox></VBox>
+
+
+
+
+
+

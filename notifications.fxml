@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.NotificationsController" stylesheets="@peerup.css" styleClass="page" spacing="12"><Label fx:id="screenKey" text="notifications" visible="false" managed="false"/><Label text="‹ Notifications" styleClass="title"/><ListView fx:id="rows" prefHeight="600"/></VBox>
+
+
+

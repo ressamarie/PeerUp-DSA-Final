@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.MessagesController" stylesheets="@peerup.css" spacing="12"><Label fx:id="screenKey" text="messages" visible="false" managed="false"/><VBox styleClass="page" spacing="10"><Label text="‹ Chat" styleClass="title"/><ComboBox fx:id="contactBox" promptText="Choose tutor or tutee" onAction="#showChat"/><ListView fx:id="chat" VBox.vgrow="ALWAYS"/><HBox spacing="8"><TextField fx:id="message" promptText="Type a message..." onAction="#send" HBox.hgrow="ALWAYS"/><Button text="➤" onAction="#send"/></HBox></VBox></VBox>
+
+
+

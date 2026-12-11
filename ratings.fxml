@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.peerup.controller.RatingsController" stylesheets="@peerup.css" styleClass="page" spacing="12">
+    <Label fx:id="screenKey" text="ratings" visible="false" managed="false"/>
+    <Label text="My Ratings &amp; Reviews" styleClass="title"/>
+    <Label fx:id="ratingStatus" text="Complete a tutoring session before rating a tutor."
+           styleClass="muted" wrapText="true"/>
+    <Label text="Completed tutor" styleClass="section-title"/>
+    <ComboBox fx:id="ratingTutor" promptText="Select a tutor from your completed sessions" onAction="#ratingTutorSelected"/>
+    <Label text="Your rating" styleClass="section-title"/>
+    <ComboBox fx:id="stars" promptText="Choose 1 to 5 stars"/>
+    <TextArea fx:id="ratingFeedback" promptText="Write your review" prefRowCount="4" wrapText="true"/>
+    <Button text="Submit rating and review" onAction="#submitRating" maxWidth="Infinity"/>
+    <Button text="Go to my sessions" onAction="#sessions" styleClass="secondary-action"/>
+    <Label text="Submitted reviews" styleClass="section-title"/>
+    <ListView fx:id="rows" VBox.vgrow="ALWAYS" styleClass="review-list"/>
+</VBox>
+

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?><?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.peerup.controller.DashboardController" spacing="12"><Label fx:id="screenKey" text="dashboard" visible="false" managed="false"/><VBox styleClass="page" spacing="14"><Label fx:id="greeting" text="Hello!" styleClass="title"/><Label text="BSIT Student • UNO-R" styleClass="muted"/><TextField fx:id="query" promptText="Search for a tutor or subject" onAction="#find"/><HBox styleClass="quick-grid"><Button text="⌕ Find Tutor" onAction="#find"/><Button text="▣ My Sessions" onAction="#sessions"/><Button text="▤ Messages" onAction="#messages"/><Button text="♙ Profile" onAction="#goProfile"/></HBox><Label text="Upcoming Sessions" styleClass="section-title"/><ListView fx:id="rows" prefHeight="180"/><Label text="Recent sessions and tutoring history" styleClass="section-title"/><ListView fx:id="historyRows" prefHeight="150"/></VBox></VBox>
+
+
+
+
